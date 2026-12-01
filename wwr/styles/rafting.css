@@ -11,8 +11,8 @@
     --accent2-color: #ffcf98e3;
     --accent-white: #fff;
     --nav-background: #264653;
-    --heading-font: "Georgia", serif;
-    --body-font: Arial, Helvetica, sans-serif;
+    --heading-font: "Amatic SC", Sans-serif;
+    --body-font: "Josefin Sans", Sans-serif;
 }
 
 header,
@@ -34,11 +34,11 @@ header {
     align-items: center;
     gap: 16px;
     background-color: var(--nav-background);
-    padding: 12px 20px;
+    padding: 2px 20px;
 }
 
 header .logo {
-    width: 100px;
+    width: 80px;
     height: auto;
     display: block;
 }
@@ -67,13 +67,14 @@ header nav ul li a {
 
 h1,
 h2 {
-    padding: 16px;
+    padding: 10px;
     width: 100%;
     opacity: 0.85;
     text-align: center;
     font-family: var(--heading-font);
     color: var(--accent-white);
     background-color: var(--accent1-color);
+    font-size: 65px;
 }
 
 nav,
@@ -98,7 +99,6 @@ article {
 .hero {
     position: relative;
     background-color: var(--secondary-color);
-    margin-top: 16px;
 }
 
 .hero img {
@@ -109,20 +109,16 @@ article {
 
 .hero h1 {
     position: absolute;
-    top: 20px;
+    top: 15px;
     width: 100%;
-    padding: 16px;
     text-align: center;
-    background-color: var(--accent1-color);
-    color: var(--accent-white);
 }
 
 .hero article {
     position: absolute;
     bottom: 5px;
     background-color: var(--accent2-color);
-    opacity: 0.90;
-    border-radius: 6px;
+    border-radius: 10px;
     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
     font-weight: bold;
 }
@@ -156,7 +152,7 @@ section {
 .history-content p {
     margin: 0;
     line-height: 1.5;
-    font-size: 0.95rem;
+    font-size: 1rem;
 }
 
 .history-content img {
@@ -237,7 +233,7 @@ footer p {
     width: 95%;
     height: 600px;
     border: 0;
-    border-radius: 6px;
+    border-radius: 0 0 6px 6px;
 }
 
 .team-grid {
@@ -245,7 +241,6 @@ footer p {
     grid-template-columns: repeat(3, 1fr);
     gap: 16px;
     border: 1px solid #3260805e;
-    opacity: 0.90;
     background-color: var(--secondary-color);
 }
 
@@ -274,7 +269,7 @@ footer p {
     padding: 16px;
     background-color: #ffffff;
     border: 1px solid #d1d5db;
-    border-radius: 6px;
+    border-radius: 0 0 10px 10px;
 }
 
 .form-group {
