@@ -67,7 +67,13 @@ header nav ul li a {
 
 h1,
 h2 {
+    padding: 16px;
+    width: 100%;
+    opacity: 0.85;
+    text-align: center;
     font-family: var(--heading-font);
+    color: var(--accent-white);
+    background-color: var(--accent1-color);
 }
 
 nav,
@@ -78,19 +84,7 @@ article {
     padding: 8px;
 }
 
-h1 {
-    position: absolute;
-    top: 20px;
-    width: 100%;
-    padding: 16px;
-    text-align: center;
-    opacity: 0.85;
-    background-color: var(--accent1-color);
-    font-family: var(--heading-font);
-    color: var(--accent-white);
-}
-
-h2 {
+.contact-title {
     color: var(--accent-white);
     padding: 16px;
     text-align: center;
@@ -235,7 +229,6 @@ footer p {
 
 /* CONTACT US PAGE */
 .contact-details p {
-    margin: 8px 0;
     padding: 0;
     text-align: center;
 }
@@ -252,7 +245,8 @@ footer p {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 16px;
-    border: 1px solid #264653;
+    border: 1px solid #3260805e;
+    background-color: #3260805e;
 }
 
 .team-grid figure {
@@ -264,11 +258,12 @@ footer p {
     height: auto;
     object-fit: cover;
     border-radius: 5px;
-    margin: 1rem 0;
+    margin-top: 1rem;
 }
 
 .team-grid figcaption {
     font-weight: bold;
+    margin: 1rem;
 }
 
 .contact-form {
